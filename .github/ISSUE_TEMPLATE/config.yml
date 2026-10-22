@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Report a security vulnerability
+    url: https://github.com/iainchesworthlabs/.github/security/policy
+    about: Use private vulnerability reporting on the affected repository. Do not open a public issue.
