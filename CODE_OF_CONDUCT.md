@@ -5,5 +5,5 @@ Harassment, personal attacks, discriminatory language and publishing other peopl
 information are not accepted in issues, pull requests, discussions or reviews.
 
 Maintainers may edit or remove comments, close issues and pull requests, and block people who
-break these rules. To report a problem, email TODO(owner: contact address). Reports are
+break these rules. To report a problem, email support@iainchesworthlabs.com. Reports are
 handled privately.
