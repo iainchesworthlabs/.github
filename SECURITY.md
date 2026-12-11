@@ -4,7 +4,7 @@
 
 Use GitHub's private vulnerability reporting: open the repository's **Security** tab and choose
 **Report a vulnerability**. Please do not open a public issue. If the tab is not available,
-email TODO(owner: security contact address).
+email support@iainchesworthlabs.com.
 
 Include the affected version or commit, steps to reproduce, and the impact you see. You will
 get an acknowledgement within a week, and an update once the report is assessed.
@@ -22,7 +22,7 @@ SBOM (`sbom.spdx.json`), and a build-provenance attestation.
 ```bash
 # 1. Import the project key (committed as docs/signing-key.asc) and check its fingerprint:
 gpg --import signing-key.asc
-gpg --fingerprint            # must match: TODO(owner: GPG key fingerprint)
+gpg --fingerprint            # must match: FD13 CB8C AC83 1664 8CD9  74D0 8149 254C 4189 4DBE
 
 # 2. Verify the checksum file and the files:
 gpg --verify SHA512SUMS.asc SHA512SUMS
